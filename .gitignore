@@ -1,0 +1,8 @@
+build/
+dist/
+*.spec
+!buildozer.spec
+__pycache__/
+.buildozer/
+bin/
+apks_error.log
